@@ -12,17 +12,22 @@ hide: true
 
 The recommended nearest airport is [**Portland International Airport (PDX)**](https://www.flypdx.com/).
 
+For international travelers, we recommend the following itinerary. In particular, **if you plan to depart from PDX early in the morning of March 18th, you will want to spend the night in a hotel near PDX rather than in Corvallis**.
+
+- Book your flight to arrive at the Portland/PDX airport on Saturday, March 13, and to depart Thursday, March 18.
+- [Book your Corvallis hotel](/centra10/venue.html) (either the Hilton Garden Inn or the Marriott Courtyard hotel) checking in Saturday, March 13 and checking out Wednesday, March 17.
+- Book a Portland hotel near PDX for the last night, checking in Wednesday, March 17 and checking out Thursday, March 18. There are several affordable hotels within 2 miles of PDX that offer shuttles to the airport, including: Country Inn & Suites by Radisson, Portland International Airport, Radisson Hotel Portland Airport, Holiday Inn Portland-Airport I-205, Tru By Hilton Portland Airport, Embassy Suites by Hilton Portland Airport.
+- March 13: When you arrive in PDX on 3/13, take the [Groome transportation shuttle](https://groometransportation.com/oregon/) directly from PDX to your Corvallis hotel; the shuttle takes 2.5 hours and has stops for both Hilton Garden Inn or the Marriott Courtyard. Alternatively, you might rent a car (the drive is about 90 minutes).
+- March 17: After you check out from your Corvallis hotel, take the Groome transportation shuttle to the PDX airport. From the PDX airport, take a hotel shuttle (or Uber/taxi) to your hotel.
+- March 18: Take a hotel shuttle from your Portland airport hotel to PDX for your departure.
+
 ### Ground Transportation from PDX to Corvallis
 
-There is an hourly shuttle service available through [Groometransportation Oregon](https://groometransportation.com/oregon/) that you can book online to travel from PDX airport, with drop-offs at both the Courtyard Marriott in downtown Corvallis and the Hilton Garden Inn near the OSU campus. The shuttle commute takes approximately 2.5 hours and fares are currently $59-$69 for adults.
+There is an hourly shuttle service available through [Groometransportation Oregon](https://groometransportation.com/oregon/) that you can book online to travel from PDX airport, with drop-offs at both the Courtyard Marriott in downtown Corvallis and the Hilton Garden Inn near the OSU campus. **The shuttle commute takes approximately 2.5 hours and fares are currently $59-$69 for adults**.
 
 Once you arrive in PDX, locate the exit from Baggage Claim closest to carousel 10 out to the roadway. Use the crosswalk to access Island 2. Proceed to the Scheduled Airporter pickup location.
 
 If you plan to rent a car, several rental car companies are available at PDX at [Portland Airport Rental Cars](https://www.flypdx.com/GroundTransportation/RentalCars); the drive to Corvallis is approximately 80 miles (130 km) and takes approximately 1 hour and 45 minutes, depending on traffic.
-
-### Air Travel
-
-Another nearby airport is **Eugene Airport (EUG)**. If you plan to fly to Eugene, the main transportation option is a rental car; the drive to Corvallis is approximately 35 miles (56 km) and takes approximately 50 minutes, depending on traffic.
 
 ## Things to do beyond CENTRA
 
